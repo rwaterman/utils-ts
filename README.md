@@ -25,7 +25,7 @@ npm install @rwaterman/utils
 
 ## Development
 
-Node 24+, TypeScript 7 (native compiler), Vitest, oxlint.
+Node 26+, TypeScript 7 (native compiler), Vitest, oxlint.
 
 ```sh
 npm ci
